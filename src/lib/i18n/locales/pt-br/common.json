@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "skills": "Habilidades",
+    "projects": "Projetos",
+    "experience": "Experiência",
+    "contact": "Contato"
+  },
+  "hero": {
+    "greeting": "Olá, eu sou",
+    "name": "Osman Dulundu",
+    "role": "Desenvolvedor Full Stack",
+    "description": "Construo aplicações web modernas com paixão e precisão.",
+    "cta": {
+      "projects": "Ver Projetos",
+      "contact": "Entre em Contato"
+    }
+  },
+  "about": {
+    "title": "Sobre Mim",
+    "description": "Sou um desenvolvedor apaixonado que adora criar soluções elegantes para problemas complexos. Com experiência em desenvolvimento frontend e backend, dou vida às ideias através do código."
+  },
+  "skills": {
+    "title": "Habilidades & Tecnologias",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Ferramentas & Outros"
+    }
+  },
+  "projects": {
+    "title": "Projetos em Destaque",
+    "viewAll": "Ver Todos os Projetos",
+    "viewProject": "Ver Projeto",
+    "github": "GitHub",
+    "liveDemo": "Demo ao Vivo",
+    "technologies": "Tecnologias",
+    "noDescription": "Um projeto construído com tecnologias modernas.",
+    "created": "Criado",
+    "updated": "Atualizado"
+  },
+  "experience": {
+    "title": "Experiência",
+    "present": "Atual",
+    "items": {
+      "dulundu-dev": {
+        "role": "Fundador & Desenvolvedor Full Stack",
+        "company": "dulundu.dev",
+        "description": "Construindo aplicações web modernas e soluções digitais. Especializado em React, TypeScript, Node.js e tecnologias de nuvem."
+      },
+      "freelance": {
+        "role": "Desenvolvedor Full Stack Freelance",
+        "company": "Freelance",
+        "description": "Trabalhei com vários clientes para entregar aplicações web personalizadas, APIs e soluções de e-commerce. Tecnologias: React, Next.js, Node.js, PostgreSQL."
+      },
+      "startup": {
+        "role": "Desenvolvedor de Software",
+        "company": "Startup de Tecnologia",
+        "description": "Desenvolvi e mantive aplicações web. Colaborei com equipes multifuncionais para entregar recursos e melhorar o desempenho do sistema."
+      }
+    }
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "description": "Tem um projeto em mente? Vamos conversar.",
+    "form": {
+      "name": "Seu Nome",
+      "email": "Seu E-mail",
+      "message": "Sua Mensagem",
+      "submit": "Enviar Mensagem",
+      "sending": "Enviando...",
+      "success": "Mensagem enviada com sucesso!",
+      "error": "Falha ao enviar mensagem. Tente novamente."
+    }
+  },
+  "footer": {
+    "built": "Construído com",
+    "and": "e",
+    "copyright": "Todos os direitos reservados."
+  },
+  "notFound": {
+    "title": "404",
+    "message": "Página não encontrada",
+    "description": "A página que você procura não existe ou foi movida.",
+    "backHome": "Voltar ao Início"
+  }
+}

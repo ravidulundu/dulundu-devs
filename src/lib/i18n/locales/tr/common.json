@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımda",
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "experience": "Deneyim",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "greeting": "Merhaba, ben",
+    "name": "Osman Dulundu",
+    "role": "Full Stack Developer",
+    "description": "Modern web uygulamaları tutku ve hassasiyetle geliştiriyorum.",
+    "cta": {
+      "projects": "Projeleri Gör",
+      "contact": "İletişime Geç"
+    }
+  },
+  "about": {
+    "title": "Hakkımda",
+    "description": "Karmaşık problemlere zarif çözümler üretmeyi seven tutkulu bir geliştiriciyim. Frontend ve backend geliştirme deneyimimle fikirleri kod aracılığıyla hayata geçiriyorum."
+  },
+  "skills": {
+    "title": "Yetenekler & Teknolojiler",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Araçlar & Diğer"
+    }
+  },
+  "projects": {
+    "title": "Öne Çıkan Projeler",
+    "viewAll": "Tüm Projeleri Gör",
+    "viewProject": "Projeyi Gör",
+    "github": "GitHub",
+    "liveDemo": "Canlı Demo",
+    "technologies": "Teknolojiler",
+    "noDescription": "Modern teknolojilerle oluşturulmuş bir proje.",
+    "created": "Oluşturulma",
+    "updated": "Güncelleme"
+  },
+  "experience": {
+    "title": "Deneyim",
+    "present": "Devam Ediyor",
+    "items": {
+      "dulundu-dev": {
+        "role": "Kurucu & Full Stack Developer",
+        "company": "dulundu.dev",
+        "description": "Modern web uygulamaları ve dijital çözümler geliştiriyorum. React, TypeScript, Node.js ve bulut teknolojilerinde uzmanlaşmış."
+      },
+      "freelance": {
+        "role": "Freelance Full Stack Developer",
+        "company": "Serbest Çalışan",
+        "description": "Çeşitli müşterilerle özel web uygulamaları, API'ler ve e-ticaret çözümleri geliştirdim. Teknolojiler: React, Next.js, Node.js, PostgreSQL."
+      },
+      "startup": {
+        "role": "Yazılım Geliştirici",
+        "company": "Teknoloji Startup'ı",
+        "description": "Web uygulamaları geliştirdim ve bakımını yaptım. Çapraz fonksiyonel ekiplerle özellik sunumu ve sistem performansını iyileştirmek için iş birliği yaptım."
+      }
+    }
+  },
+  "contact": {
+    "title": "İletişime Geç",
+    "description": "Aklınızda bir proje mi var? Konuşalım.",
+    "form": {
+      "name": "Adınız",
+      "email": "E-posta Adresiniz",
+      "message": "Mesajınız",
+      "submit": "Mesaj Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Mesaj başarıyla gönderildi!",
+      "error": "Mesaj gönderilemedi. Lütfen tekrar deneyin."
+    }
+  },
+  "footer": {
+    "built": "Yapımda kullanılanlar:",
+    "and": "ve",
+    "copyright": "Tüm hakları saklıdır."
+  },
+  "notFound": {
+    "title": "404",
+    "message": "Sayfa bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil veya taşınmış.",
+    "backHome": "Ana Sayfaya Dön"
+  }
+}
